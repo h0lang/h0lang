@@ -8,6 +8,8 @@ H0 is an open-source, self-hosted native programming language designed for AI co
 
 Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-x64-2026-12-02.tar.gz) or [Windows x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-windows-x64-2026-12-02.zip) and extract it. The prebuilt tools run without installing the H0 compiler. Check the archives against the [SHA-256 checksums](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-bundle-SHA256SUMS.txt). Windows users can also use the [Scoop bucket](https://github.com/h0lang/scoop-h0).
 
+Debian and Ubuntu x64 users can install the [H0 tools .deb](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-amd64-2026-12-02.deb). See the [release notes](https://github.com/h0lang/h0/releases/tag/v0.1.1) for checksum and install commands.
+
 | Repository | What it does |
 | --- | --- |
 | [h0-grep](https://github.com/h0lang/h0-grep) | Find fixed strings in files or piped input. |
