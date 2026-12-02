@@ -1,0 +1,23 @@
+# Project H0
+
+H0 is an open-source, self-hosted native programming language designed for AI coding agents. Human readability is optional. Start by running the compiler or trying one of the standalone tools written in H0.
+
+[Official site](https://h0lang.com/) | [H0 compiler and examples](https://github.com/h0lang/h0) | [Native toolchain release](https://github.com/h0lang/h0/releases/tag/v0.1.1)
+
+## Run the tools
+
+Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-x64-2026-12-02.tar.gz) or [Windows x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-windows-x64-2026-12-02.zip) and extract it. The prebuilt tools run without installing the H0 compiler. Check the archives against the [SHA-256 checksums](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-bundle-SHA256SUMS.txt). Windows users can also use the [Scoop bucket](https://github.com/h0lang/scoop-h0).
+
+| Repository | What it does |
+| --- | --- |
+| [h0-grep](https://github.com/h0lang/h0-grep) | Find fixed strings in files or piped input. |
+| [h0-jq](https://github.com/h0lang/h0-jq) | Query and transform JSON with documented jq-style filters. |
+| [h0-mcp](https://github.com/h0lang/h0-mcp) | Expose local SHA-256, Base64, H0 source Merkle roots, and C ABI layout over MCP stdio. |
+| [h0-md](https://github.com/h0lang/h0-md) | Convert Markdown to HTML. |
+| [h0-redis](https://github.com/h0lang/h0-redis) | Run a standalone RESP2 key-value server. |
+
+Browse the [public MCP listing](https://glama.ai/mcp/servers/h0lang/h0-mcp) or try the [h0-jq CI report example](https://github.com/h0lang/h0-jq/releases/download/v0.2.0/h0-jq-ci-json-preview.png).
+
+## Contribute
+
+Open an issue in the repository for the tool you tried. Include the platform, version, exact command, and expected output. The compiler repository documents [how its AI reviewer and CI gate merges](https://github.com/h0lang/h0/blob/main/.github/AI_REVIEW.md).
