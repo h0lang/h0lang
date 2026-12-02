@@ -4,6 +4,16 @@ H0 is an open-source, self-hosted native programming language designed for AI co
 
 [Official site](https://h0lang.com/) | [H0 compiler and examples](https://github.com/h0lang/h0) | [Native toolchain release](https://github.com/h0lang/h0/releases/tag/v0.1.1)
 
+## Use H0 in CI
+
+The [H0 setup action](https://github.com/h0lang/h0/tree/1edf69c2daa532619afc21cffa917f002ba3d199/.github/actions/setup-h0) installs the checksum-verified H0 v0.1.1 toolchain on Linux x64 and Windows x64 GitHub runners.
+
+```yaml
+- uses: h0lang/h0/.github/actions/setup-h0@1edf69c2daa532619afc21cffa917f002ba3d199
+  with:
+    version: v0.1.1
+```
+
 ## Run the tools
 
 Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-x64-2026-12-02.tar.gz) or [Windows x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-windows-x64-2026-12-02.zip) and extract it. The prebuilt tools run without installing the H0 compiler. Check the archives against the [SHA-256 checksums](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-bundle-SHA256SUMS.txt). Windows users can also use the [Scoop bucket](https://github.com/h0lang/scoop-h0).
