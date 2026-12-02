@@ -6,6 +6,8 @@ H0 is an open-source, self-hosted native programming language designed for AI co
 
 ## Use H0 in CI
 
+Create a repository from the [H0 CLI starter](https://github.com/h0lang/h0-cli-starter/generate) to build and test a native SHA-256 utility on both platforms.
+
 The [H0 setup action](https://github.com/h0lang/h0/tree/1edf69c2daa532619afc21cffa917f002ba3d199/.github/actions/setup-h0) installs the checksum-verified H0 v0.1.1 toolchain on Linux x64 and Windows x64 GitHub runners.
 
 ```yaml
