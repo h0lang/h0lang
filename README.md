@@ -18,7 +18,18 @@ The [H0 setup action](https://github.com/h0lang/h0/tree/1edf69c2daa532619afc21cf
 
 ## Run the tools
 
-Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-x64-2026-12-02.tar.gz) or [Windows x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-windows-x64-2026-12-02.zip) and extract it. The prebuilt tools run without installing the H0 compiler. Check the archives against the [SHA-256 checksums](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-bundle-SHA256SUMS.txt). Windows users can also use the [Scoop bucket](https://github.com/h0lang/scoop-h0).
+Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-x64-2026-12-02.tar.gz) or [Windows x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-windows-x64-2026-12-02.zip) and extract it. The prebuilt tools run without installing the H0 compiler. Check the archives against the [SHA-256 checksums](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-bundle-SHA256SUMS.txt).
+
+### Install H0 on Windows with Scoop
+
+With [Scoop](https://scoop.sh/) installed on Windows x64, add the H0 bucket and install the compiler:
+
+```powershell
+scoop bucket add h0 https://github.com/h0lang/scoop-h0
+scoop install h0/h0
+```
+
+The same [Scoop bucket](https://github.com/h0lang/scoop-h0) contains all five tools.
 
 Debian and Ubuntu x64 users can install the [H0 tools .deb](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-amd64-2026-12-02.deb). See the [release notes](https://github.com/h0lang/h0/releases/tag/v0.1.1) for checksum and install commands.
 
