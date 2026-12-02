@@ -20,6 +20,8 @@ The [H0 setup action](https://github.com/h0lang/h0/tree/1edf69c2daa532619afc21cf
 
 Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-x64-2026-12-02.tar.gz) or [Windows x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-windows-x64-2026-12-02.zip) and extract it. The prebuilt tools run without installing the H0 compiler. Check the archives against the [SHA-256 checksums](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-bundle-SHA256SUMS.txt).
 
+[Agent quickstart](https://hae.so/project-h0/docs/llms.txt) covers the compiler, a runnable calendar example, and the native Tape guides.
+
 ### Install H0 on Windows with Scoop
 
 With [Scoop](https://scoop.sh/) installed on Windows x64, add the H0 bucket and install the compiler:
