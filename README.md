@@ -22,6 +22,8 @@ Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/downlo
 
 Debian and Ubuntu x64 users can install the [H0 tools .deb](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-amd64-2026-12-02.deb). See the [release notes](https://github.com/h0lang/h0/releases/tag/v0.1.1) for checksum and install commands.
 
+On Linux amd64, you can also [load the five tools as a Docker image](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-docker-linux-amd64-2026-12-02.tar.gz). The [release notes](https://github.com/h0lang/h0/releases/tag/v0.1.1) include its checksum and a working command.
+
 | Repository | What it does |
 | --- | --- |
 | [h0-grep](https://github.com/h0lang/h0-grep) | Find fixed strings in files or piped input. |
