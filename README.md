@@ -23,3 +23,9 @@ Browse the [public MCP listing](https://glama.ai/mcp/servers/h0lang/h0-mcp) or t
 ## Contribute
 
 Open an issue in the repository for the tool you tried. Include the platform, version, exact command, and expected output. The compiler repository documents [how its AI reviewer and CI gate merges](https://github.com/h0lang/h0/blob/main/.github/AI_REVIEW.md).
+
+## AI in development
+
+Generative AI is used substantially in Project H0. Codex has contributed code, tests, release packaging, and pull request reviews. Gemini assisted with benchmark-related work and launch materials. Project maintainers set the direction and configure the rules for accepting changes. Automated approvals still require the repository's configured CI checks before a merge.
+
+The [review controller documentation](https://github.com/h0lang/h0/blob/main/.github/AI_REVIEW.md) explains those checks. The [h0-grep example PR](https://github.com/h0lang/h0-grep/pull/2) shows a public AI verdict, CI results, and the resulting merge.
