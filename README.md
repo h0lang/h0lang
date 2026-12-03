@@ -18,7 +18,9 @@ The [H0 setup action](https://github.com/h0lang/h0/tree/1edf69c2daa532619afc21cf
 
 ## Run the tools
 
-Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-x64-2026-12-02.tar.gz) or [Windows x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-windows-x64-2026-12-02.zip) and extract it. The prebuilt tools run without installing the H0 compiler. Check the archives against the [SHA-256 checksums](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-bundle-SHA256SUMS.txt).
+[Choose an H0 tool by task](https://github.com/h0lang/h0/blob/main/AGENT-TOOLS.md): local MCP, JSON processing, log search, Markdown reports, RESP2 fixtures, HTTP and SQL. The guide links reproducible checks and describes compatibility scope.
+
+Download the bundle for [Linux x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-x64-2026-12-03-r5.tar.gz) or [Windows x64](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-windows-x64-2026-12-03-r5.zip) and extract it. The prebuilt tools run without installing the H0 compiler. Check the archives against the [SHA-256 checksums](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-bundle-r5-SHA256SUMS.txt).
 
 [Agent quickstart](https://hae.so/project-h0/docs/llms.txt) covers the compiler, a runnable calendar example, and the native Tape guides. With Docker, try the [Linux x64 compiler image](https://github.com/h0lang/h0/pkgs/container/h0-compiler).
 
@@ -33,19 +35,21 @@ scoop install h0/h0
 
 The same [Scoop bucket](https://github.com/h0lang/scoop-h0) contains all five tools.
 
-Debian and Ubuntu x64 users can install the [H0 tools .deb](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-amd64-2026-12-02.deb). See the [release notes](https://github.com/h0lang/h0/releases/tag/v0.1.1) for checksum and install commands.
+Debian and Ubuntu x64 users can install the [H0 tools .deb](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-linux-amd64-2026-12-03-r5.deb). See the [release notes](https://github.com/h0lang/h0/releases/tag/v0.1.1) for checksum and install commands.
 
-Use `docker pull ghcr.io/h0lang/h0-tools:0.1.1-20261202` to get the [public H0 tools container](https://github.com/h0lang/h0/pkgs/container/h0-tools).
+Use `docker pull ghcr.io/h0lang/h0-tools:0.1.1-20261203-r5` to get the [public H0 tools container](https://github.com/h0lang/h0/pkgs/container/h0-tools).
 
-On Linux amd64, you can also [load the five tools as a Docker image](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-docker-linux-amd64-2026-12-02.tar.gz). The [release notes](https://github.com/h0lang/h0/releases/tag/v0.1.1) include its checksum and a working command.
+On Linux amd64, you can also [load the five tools as a Docker image](https://github.com/h0lang/h0/releases/download/v0.1.1/h0-tools-docker-linux-amd64-2026-12-03-r5.tar.gz). The [release notes](https://github.com/h0lang/h0/releases/tag/v0.1.1) include its checksum and a working command.
 
 | Repository | What it does |
 | --- | --- |
-| [h0-grep](https://github.com/h0lang/h0-grep) | Find fixed strings in files or piped input. |
+| [h0-grep](https://github.com/h0lang/h0-grep) | Search files or stdin with fixed strings, BRE/ERE regular expressions, context and recursive traversal. |
 | [h0-jq](https://github.com/h0lang/h0-jq) | Query and transform JSON with documented jq-style filters. |
 | [h0-mcp](https://github.com/h0lang/h0-mcp) | Expose local SHA-256, Base64, H0 source Merkle roots, and C ABI layout over MCP stdio. |
 | [h0-md](https://github.com/h0lang/h0-md) | Convert Markdown to HTML. |
 | [h0-redis](https://github.com/h0lang/h0-redis) | Run a standalone RESP2 key-value server. |
+| [h0-http](https://github.com/h0lang/h0-http) | Serve static files and a local HTTP/1.1 REST key-value API. |
+| [h0-sql](https://github.com/h0lang/h0-sql) | Run SQL queries with JSON/CSV output and a journal for persistence. |
 
 Browse the [public MCP listing](https://glama.ai/mcp/servers/h0lang/h0-mcp) or try the [h0-jq CI report example](https://github.com/h0lang/h0-jq/releases/download/v0.2.0/h0-jq-ci-json-preview.png).
 
