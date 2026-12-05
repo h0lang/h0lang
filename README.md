@@ -50,6 +50,8 @@ On Linux amd64, you can also [load the five tools as a Docker image](https://git
 | [h0-redis](https://github.com/h0lang/h0-redis) | Run a standalone RESP2 key-value server. |
 | [h0-http](https://github.com/h0lang/h0-http) | Serve static files and a local HTTP/1.1 REST key-value API. |
 | [h0-sql](https://github.com/h0lang/h0-sql) | Run SQL queries with JSON/CSV output and a journal for persistence. |
+| [h0-wasm](https://github.com/h0lang/h0-wasm) | Run WebAssembly 1.0 MVP and WASI modules in a ~60 KB native binary. |
+| [h0-zip](https://github.com/h0lang/h0-zip) | Create, test, inspect, and smart-extract RFC 1951 DEFLATE ZIP archives with Zip-Slip defense. |
 
 Browse the [public MCP listing](https://glama.ai/mcp/servers/h0lang/h0-mcp) or try the [h0-jq CI report example](https://github.com/h0lang/h0-jq/releases/download/v0.2.0/h0-jq-ci-json-preview.png).
 
