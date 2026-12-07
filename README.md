@@ -40,6 +40,14 @@ The [agent quickstart](https://github.com/h0lang/h0/blob/main/llms.txt) covers t
 
 Browse the [public MCP listing](https://glama.ai/mcp/servers/h0lang/h0-mcp) or try the [h0-jq CI report example](https://github.com/h0lang/h0-jq/releases/download/v0.2.0/h0-jq-ci-json-preview.png).
 
+## Media kit
+
+[![H0 concept artwork: nine native tools in an unmanned workshop](https://github.com/h0lang/h0lang/releases/download/media-2026-12-07/h0-native-tools-agent-world.jpg)](https://github.com/h0lang/h0lang/releases/tag/media-2026-12-07)
+
+**Native tools. Agent world.** [Download the media pack](https://github.com/h0lang/h0lang/releases/tag/media-2026-12-07) for PNG and JPEG artwork, a silent eight-second video, English and Korean descriptions, source links, and SHA-256 checksums.
+
+This is AI-generated concept artwork. The nine tools are experimental releases for Linux x64 and Windows x64, with documented subsets. The artwork does not demonstrate actual hardware, performance, or unattended operation.
+
 ## Contribute
 
 Open an issue in the repository for the tool you tried. Include the platform, version, exact command, and expected output. The compiler repository documents [how its AI reviewer and CI gate merges](https://github.com/h0lang/h0/blob/main/.github/AI_REVIEW.md).
