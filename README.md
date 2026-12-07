@@ -30,7 +30,7 @@ The **r11 portable snapshot (2026-12-06)** contains all nine tools in the table 
 
 See the [tools quickstart](https://github.com/h0lang/h0/blob/main/TOOLS-QUICKSTART.md) for the report workflow, optional package managers and version-pinned Debian/Docker snapshots. Those installation routes have their own tool versions and coverage; they are not interchangeable with r11.
 
-The [agent quickstart](https://github.com/h0lang/h0/blob/main/llms.txt) covers the compiler and a runnable calendar example. The [H0 Tape skill](https://github.com/h0lang/h0/tree/main/skills/h0-tape) supplies editing instructions and supporting references for coding agents.
+The [agent quickstart](https://github.com/h0lang/h0/blob/main/llms.txt) covers the compiler and a runnable calendar example. The [H0 Tape skill](https://github.com/h0lang/h0/tree/main/skills/h0-tape) supplies editing instructions and supporting references for coding agents. You can also [install these instructions directly from the website](https://hae.so/project-h0/.well-known/agent-skills/INSTALL.md), with a tested project-scoped lock file; compiler binaries are separate.
 
 | Repository | What it does |
 | --- | --- |
