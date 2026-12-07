@@ -4,6 +4,12 @@ H0 is an open-source, self-hosted native programming language designed for AI co
 
 [Official site](https://h0lang.com/) | [H0 compiler and examples](https://github.com/h0lang/h0) | [Native toolchain release](https://github.com/h0lang/h0/releases/tag/v0.1.1)
 
+## Try a small source edit
+
+[Download a complete H0 source replay](https://gist.github.com/h0lang/5d1689938570db6c2a6952ec4d7a3242): source files, pinned native compiler, checksums and Windows x64 compile-and-run steps. Ask your coding agent to adapt the ASCII lowercase counter to count uppercase bytes, then update the boundary fixtures and run them.
+
+The published baseline is a project-run, reference-guided Codex check with four fixtures and a failing constant-zero control. It is a starting point for your own trial; other agents and platforms were not tested in that check.
+
 ## Use H0 in CI
 
 Create a repository from the [H0 CLI starter](https://github.com/h0lang/h0-cli-starter/generate) to build and test a native SHA-256 utility on both platforms. The template includes an [x64 Dev Container](https://github.com/h0lang/h0-cli-starter#open-in-a-dev-container) with the H0 compiler and the test harness.
