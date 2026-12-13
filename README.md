@@ -4,6 +4,14 @@ H0 is an open-source, self-hosted native programming language designed for AI co
 
 [Official site](https://h0lang.com/) | [H0 compiler and examples](https://github.com/h0lang/h0) | [Native toolchain release](https://github.com/h0lang/h0/releases/tag/v0.1.1)
 
+## Five lines. One year.
+
+[![Project H0’s printable 2027 calendar with January starting on Friday](https://hae.so/project-h0/h0-calendar-2027-share.png)](https://hae.so/project-h0/2027.html)
+
+Can you spot twelve months in five lines of H0? [Read the calendar example](https://hae.so/project-h0/2027.html) with a coding agent, then compare February 2027 with February 2028.
+
+[한국어](https://hae.so/project-h0/2027-ko.html) · [日本語](https://hae.so/project-h0/2027-ja.html) · [简体中文](https://hae.so/project-h0/2027-zh.html) · [Español](https://hae.so/project-h0/2027-es.html) · [Français](https://hae.so/project-h0/2027-fr.html) · [Deutsch](https://hae.so/project-h0/2027-de.html) · Print [A4](https://hae.so/project-h0/h0-calendar-2027-a4.pdf) or [US Letter](https://hae.so/project-h0/h0-calendar-2027-letter.pdf)
+
 ## Try a small source edit
 
 [Download a complete H0 source replay](https://gist.github.com/h0lang/5d1689938570db6c2a6952ec4d7a3242): source files, pinned native compiler, checksums and Windows x64 compile-and-run steps. Ask your coding agent to adapt the ASCII lowercase counter to count uppercase bytes, then update the boundary fixtures and run them.
